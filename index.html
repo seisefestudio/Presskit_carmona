@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>I'm Carmona · Presskit</title>
+<meta name="description" content="Presskit de Carmona: primeros pasos, Renaissance, sencillos y conciertos.">
+<link rel="icon" href="assets/cara.svg" type="image/svg+xml">
+<link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+<main id="presskit" aria-label="Presskit de Carmona"></main>
+
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Galería de conciertos" hidden>
+  <button class="lb-cerrar" aria-label="Cerrar">×</button>
+  <button class="lb-nav lb-prev" aria-label="Anterior">←</button>
+  <div class="lb-media"></div>
+  <button class="lb-nav lb-next" aria-label="Siguiente">→</button>
+  <div class="lb-contador"></div>
+</div>
+
+<script src="assets/slides.js"></script>
+<script src="conciertos.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
